@@ -16,3 +16,4 @@ router.get('/api/products/bestseller', async (req: Request, res: Response) => {
 });
 
 export { router as bestsellerRouter };
+// demo: chi build service product
