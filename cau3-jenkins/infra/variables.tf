@@ -46,13 +46,13 @@ variable "ssh_public_key" {
 variable "jenkins_instance_type" {
   description = "Máy chạy Jenkins + SonarQube + Docker build (khuyến nghị >= 16GB RAM)"
   type        = string
-  default     = "t3.xlarge"
+  default     = "m7i-flex.large"
 }
 
 variable "k3s_instance_type" {
   description = "Máy chạy k3s (ứng dụng ~13 pod)"
   type        = string
-  default     = "t3.large"
+  default     = "m7i-flex.large"
 }
 
 variable "vpc_cidr" {
