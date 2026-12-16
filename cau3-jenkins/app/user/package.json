@@ -9,12 +9,16 @@
     "test": "cross-env NODE_ENV=development jest --watchAll --no-cache",
     "test:ci": "cross-env NODE_ENV=development jest"
   },
-  "jest": {
+    "jest": {
     "preset": "ts-jest",
     "testEnvironment": "node",
     "setupFilesAfterEnv": [
       "./src/test/setup.ts"
-    ]
+    ],
+    "moduleNameMapper": {
+      "^@dicebear/core$": "<rootDir>/src/test/__mocks__/dicebear-core.ts",
+      "^@dicebear/collection$": "<rootDir>/src/test/__mocks__/dicebear-collection.ts"
+    }
   },
   "keywords": [],
   "author": "",
