@@ -27,7 +27,7 @@ snap install aws-cli --classic
 curl -sfL https://get.k3s.io | INSTALL_K3S_CHANNEL=stable sh -s - server \
   --write-kubeconfig-mode 0644 \
   --node-ip "$PRIVATE_IP" \
-  --node-external-ip "$PUBLIC_IP" \
+  --advertise-address "$PRIVATE_IP" \
   --tls-san "$PRIVATE_IP" \
   --tls-san "$PUBLIC_IP"
 

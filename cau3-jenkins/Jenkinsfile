@@ -70,7 +70,7 @@ pipeline {
           if (params.BUILD_ALL) {
             env.CHANGED_SERVICES = ALL_SERVICES.join(',')
           } else {
-            def prev = env.GIT_PREVIOUS_SUCCESSFUL_COMMIT ?: ''
+            def prev = env.GIT_PREVIOUS_SUCCESSFUL_COMMIT ?: env.GIT_PREVIOUS_COMMIT ?: ''
             env.CHANGED_SERVICES = sh(returnStdout: true,
               script: "bash cau3-jenkins/scripts/detect-changes.sh '${prev}' HEAD").trim()
           }
